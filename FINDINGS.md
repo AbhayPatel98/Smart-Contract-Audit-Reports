@@ -1,8 +1,5 @@
 # Ethereal — Security Audit Findings
 
-
-**Report codename:** Green Rabbit
-
 **Contract:** `Ethereal`
 
 **File:** `Test/src/Test.sol`
