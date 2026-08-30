@@ -1,11 +1,18 @@
 # Ethereal — Security Audit Findings
 
+
 **Report codename:** Green Rabbit
+
 **Contract:** `Ethereal`
+
 **File:** `Test/src/Test.sol`
+
 **Size:** 295 lines · 1 contract · 1 interface
+
 **Compiler:** pragma `^0.8.0` (built and checked under solc `0.8.28`)
+
 **Dependencies:** OpenZeppelin Contracts v5.7.0
+
 **Date:** 2026-08-30
 
 ---
