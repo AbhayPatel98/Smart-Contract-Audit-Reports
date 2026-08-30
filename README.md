@@ -47,7 +47,8 @@ Severity Legend:
 | ⚪ Info | Notes and best practices |
 
 ---
-How to use this repo____
+How to use this repo -
+
 ✔ Developers — Learn common attack vectors  
 ✔ Auditors — Reference structured report formatting  
 ✔ Recruiters — See evidence of audit capability
