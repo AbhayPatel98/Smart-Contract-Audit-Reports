@@ -1,13 +1,3 @@
-# Smart-Contract-Audit-Reports/
-
-├─ reports/
-│   └─ protocol-name-audit.pdf
-├─ code/
-│   └─ protocol-name-reviewed-files/
-├─ summaries/
-│   └─ protocol-name-summary.md
-├─ images/
-│   └─ diagrams.png
 
 #  Smart Contract Audit Reports
 A professional library of smart contract security audits conducted on various DeFi protocols, tokens, and Solidity-based systems.
