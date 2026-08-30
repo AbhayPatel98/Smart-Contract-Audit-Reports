@@ -309,9 +309,11 @@ The comment says 3 decimals; the code divides by `1e4`. Add a named `FEE_DENOMIN
 
 ---
 
-### I-01 — The repository doesn't build and the contract has no tests
+### I-01 — The repository doesn't build, and the contract has no tests
 
-**File:** `Test/foundry.toml`, `Test/test/Counter.t.sol` · **Severity:** Informational
+**File:** `Test/foundry.toml`, `Test/test/Test.t.sol` · 
+
+**Severity:** Informational
 
 See the Testing section below.
 
